@@ -1,0 +1,5 @@
+.DS_Store
+# Unbenutzte Original-Downloads der alten Seite (die verwendeten Bilder liegen als WebP in assets/img)
+assets/orig/portrait-*.jpg
+assets/orig/wald-gentleman-1200.jpg
+assets/orig/herbst-1200.jpg
